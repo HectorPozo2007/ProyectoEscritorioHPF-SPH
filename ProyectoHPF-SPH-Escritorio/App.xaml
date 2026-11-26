@@ -1,0 +1,31 @@
+﻿<Application x:Class="ProyectoHPF_SPH_Escritorio.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ProyectoHPF_SPH_Escritorio"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             StartupUri="Vista/Dialogos/Login.xaml">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <!-- MahApps.Metro -->
+                <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Controls.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Fonts.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/MahApps.Metro;component/Styles/Themes/Dark.Cobalt.xaml" />
+
+                <!-- Material Design 3 y Paleta Personalizada -->
+                <materialDesign:CustomColorTheme BaseTheme="Light" PrimaryColor="#C92D24" SecondaryColor="#F5C83E" />
+                
+                <ResourceDictionary Source="pack://application:,,,/MaterialDesignThemes.Wpf;component/Themes/MaterialDesign3.Defaults.xaml" />
+
+
+                <ResourceDictionary Source="/Recursos/Estilos/Colors.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            
+            <!-- Aplicar fondo Crema y texto Marrón oscuro por defecto -->
+            <SolidColorBrush x:Key="MaterialDesignPaper" Color="#FFFAF2" />
+            <SolidColorBrush x:Key="MaterialDesignBody" Color="#30221C" />
+            
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

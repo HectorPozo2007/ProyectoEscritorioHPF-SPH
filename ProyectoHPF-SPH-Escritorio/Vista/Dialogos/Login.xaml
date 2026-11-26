@@ -1,0 +1,75 @@
+﻿<Window x:Class="ProyectoHPF_SPH_Escritorio.Vista.Dialogos.Login"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes"
+        TextElement.Foreground="{DynamicResource MaterialDesignBody}"
+        Background="{DynamicResource MaterialDesignPaper}"
+        Title="Log In" Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="45*"/>
+            <ColumnDefinition Width="55*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Panel Izquierdo: Formulario -->
+        <Grid Grid.Column="0" Margin="40">
+            <StackPanel VerticalAlignment="Center">
+
+                <TextBlock Text="INICIAR SESIÓN" TextAlignment="Center" FontSize="36" FontWeight="Heavy" Margin="0,0,0,40" />
+
+                <!-- Tarjeta del Formulario con Sombra -->
+                <mat:Card Background="White" UniformCornerRadius="20" Padding="30" mat:ElevationAssist.Elevation="Dp4">
+                    <StackPanel>
+
+                        <!-- Campo Correo -->
+                        <Border CornerRadius="25" BorderBrush="#30221C" BorderThickness="1.5" Height="50" Margin="0,0,0,20" Background="#FFFAF2">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="50" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <mat:PackIcon Kind="EmailOutline" Grid.Column="0" Width="24" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#30221C" />
+                                <TextBox Grid.Column="1" mat:HintAssist.Hint="Correo electrónico" mat:TextFieldAssist.DecorationVisibility="Hidden" BorderThickness="0" VerticalAlignment="Center" FontSize="15" Background="Transparent" Foreground="#30221C" />
+                            </Grid>
+                        </Border>
+
+                        <!-- Campo Contraseña -->
+                        <Border CornerRadius="25" BorderBrush="#30221C" BorderThickness="1.5" Height="50" Margin="0,0,0,5" Background="#FFFAF2">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="50" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <mat:PackIcon Kind="LockOutline" Grid.Column="0" Width="24" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#30221C" />
+                                <PasswordBox Grid.Column="1" mat:HintAssist.Hint="Contraseña" mat:TextFieldAssist.DecorationVisibility="Hidden" BorderThickness="0" VerticalAlignment="Center" FontSize="15" Background="Transparent" Foreground="#30221C" />
+                            </Grid>
+                        </Border>
+
+                        <!-- Enlace "He olvidado mi contraseña" -->
+                        <Button Style="{StaticResource MaterialDesignFlatButton}" 
+                                Content="He olvidado mi contraseña" 
+                                HorizontalAlignment="Right" 
+                                Foreground="#30221C" 
+                                FontSize="13" 
+                                Margin="0,0,0,20" 
+                                Height="Auto" 
+                                Padding="5,2" />
+
+                        <!-- Botón Principal -->
+                        <Button Style="{StaticResource MaterialDesignRaisedButton}" 
+                                mat:ButtonAssist.CornerRadius="25" 
+                                Height="50" Background="#C92D24" BorderBrush="#C92D24" Foreground="White" 
+                                FontSize="16" FontWeight="Bold" Content="LOG IN" />
+                    </StackPanel>
+                </mat:Card>
+
+            </StackPanel>
+        </Grid>
+
+        <!-- Panel Derecho: Imagen -->
+        <Grid Grid.Column="1" Background="#30221C">
+            <Image Source="/Recursos/Imagenes/pngwing.com.png" Stretch="UniformToFill" />
+        </Grid>
+    </Grid>
+</Window>

@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>ProyectoHPF_SPH_Escritorio</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Recursos\Imagenes\pngwing.com.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Remove="Recursos\Estilos\Colors.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Datos\Repositorios\" />
+    <Folder Include="Modelos\" />
+    <Folder Include="Recursos\Iconos\" />
+    <Folder Include="Servicios\Interfaces\" />
+    <Folder Include="ViewModel\" />
+    <Folder Include="Vista\NewFolder\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes.MahApps" Version="5.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Recursos\Estilos\Colors.xaml" />
+    <Resource Include="Recursos\Imagenes\pngwing.com.png" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="BrandPrimaryBrush" Color="#C92D24"/>
+    <SolidColorBrush x:Key="BrandMustardBrush" Color="#F5C83E"/>
+    <SolidColorBrush x:Key="SurfaceDarkBrush" Color="#30221C"/>
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#271D17"/>
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#FFFAF2"/>
+    <SolidColorBrush x:Key="SurfaceSecondaryBrush" Color="#F1E9DF"/>
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#8B7E74"/>
+    <SolidColorBrush x:Key="BorderSubtleBrush" Color="#EEE5DB"/>
+    <SolidColorBrush x:Key="SurfaceSoftRedBrush" Color="#F5E4DB"/>
+</ResourceDictionary>

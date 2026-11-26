@@ -1,0 +1,173 @@
+﻿<mah:MetroWindow x:Class="ProyectoHPF_SPH_Escritorio.MainWindow"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        Title="Smash House - Espacio de Trabajo" 
+        MinHeight="720" MinWidth="1024"
+        xmlns:mah="clr-namespace:MahApps.Metro.Controls;assembly=MahApps.Metro"
+        WindowState="Maximized"
+        Background="{StaticResource BackgroundBrush}"
+        ShowTitleBar="False"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="20*"/>
+            <ColumnDefinition Width="80*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Barra lateral -->
+        <Border Background="{StaticResource SurfaceDarkBrush}" Grid.Column="0" Padding="24">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <!--Si pongo una row en medio que ocupe todo el tamaño posible, separo la row de arriba y la de abjo, preguntar a Jero otra forma-->
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0">
+                    <TextBlock Text="smash house." Foreground="White" FontSize="29" FontWeight="ExtraBold" Margin="0,0,0,4"/>
+                    <TextBlock Text="BUENA COMIDA. BUEN EQUIPO." Foreground="{StaticResource BrandMustardBrush}" FontSize="10" FontWeight="Bold"/>
+
+                    <Border BorderBrush="{StaticResource TextSecondaryBrush}" BorderThickness="1" CornerRadius="8" Margin="0,32,0,32" Padding="12">
+                        <StackPanel>
+                            <TextBlock Text="Madrid · Malasaña" Foreground="White" FontSize="12"/>
+                            <!-- Este tipo de datos luego tendremos que conectarlos con la base de datos-->
+                            <TextBlock Text="Turno de noche · 19:00–00:00" Foreground="{StaticResource BrandMustardBrush}" FontSize="10" Margin="0,4,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <TextBlock Text="ESPACIO DE TRABAJO" Foreground="{StaticResource TextSecondaryBrush}" FontSize="10" FontWeight="Bold" Margin="0,0,0,16"/>
+
+                    <!-- Boton Navegacion Activo -->
+                    <Border Background="{StaticResource BrandPrimaryBrush}" CornerRadius="8" Padding="16,12">
+                        <Grid>
+                            <TextBlock Text="Pedidos" Foreground="White" FontSize="15" FontWeight="Bold"/>
+                            <!-- Esto tambien tendra que ser automatico -->
+                            <Border Background="{StaticResource BrandMustardBrush}" CornerRadius="10" HorizontalAlignment="Right" Padding="8,2">
+                                <TextBlock Text="6" Foreground="{StaticResource SurfaceDarkBrush}" FontSize="12" FontWeight="Bold"/>
+                            </Border>
+                        </Grid>
+                    </Border>
+
+                    <TextBlock Text="Productos" Foreground="White" FontSize="15" Margin="16,24,0,0"/>
+                    <TextBlock Text="Inventario" Foreground="White" FontSize="15" Margin="16,24,0,0"/>
+                </StackPanel>
+
+                <!-- Tarjeta de mensaje y Pie -->
+                <StackPanel Grid.Row="2">
+                    <Border Background="#3D2E26" CornerRadius="12" Padding="16" Margin="0,0,0,24">
+                        <StackPanel>
+                            <TextBlock Text="Un buen turno se hace en equipo." Foreground="White" FontSize="18" FontWeight="Bold" TextWrapping="Wrap"/>
+                            <TextBlock Text="Cada pedido cuenta." Foreground="{StaticResource TextSecondaryBrush}" FontSize="12" Margin="0,8,0,0"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Perfil del usuario -->
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="Auto"/>
+                        </Grid.ColumnDefinitions>
+                        <Border Width="32" Height="32" CornerRadius="16" Background="{StaticResource BrandMustardBrush}">
+                            <TextBlock Text="AS" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="{StaticResource SurfaceDarkBrush}" FontWeight="Bold"/>
+                        </Border>
+                        <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="Álex Santos" Foreground="White" FontSize="14"/>
+                            <TextBlock Text="Trabajador" Foreground="{StaticResource BrandMustardBrush}" FontSize="11"/>
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Area Principal -->
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="100"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Topbar -->
+            <Border Grid.Row="0" BorderBrush="{StaticResource BorderSubtleBrush}" BorderThickness="0,0,0,1" Padding="36">
+                <Grid>
+                    <TextBlock Text="Operaciones / Inicio" VerticalAlignment="Center" Foreground="{StaticResource TextSecondaryBrush}"/>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+
+                        <!-- Esto tambien debe ser automatico -->
+                        <TextBlock Text="Miércoles, 28 oct · 20:42" Foreground="{StaticResource TextSecondaryBrush}" VerticalAlignment="Center" Margin="0,0,16,0"/>
+                        <Border Background="{StaticResource SurfaceSecondaryBrush}" CornerRadius="16" Padding="12,6" Margin="0,0,16,0">
+                            <TextBlock Text="Trabajador" FontWeight="Bold"/>
+                        </Border>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Pedidos -->
+            <Grid Grid.Row="1">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="Auto"></RowDefinition>
+                    <RowDefinition Height="Auto"></RowDefinition>
+
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="COCINA EN MARCHA" FontSize="9" Grid.Row="0" Padding="40,40,0,0" FontWeight="Black" Foreground="{StaticResource BrandPrimaryBrush}" ></TextBlock>
+                <TextBlock Text="Pedidos pendientes" FontSize="40" Padding="40,20,0,0"  Grid.Row="1" FontWeight="ExtraBold"></TextBlock>
+                <TextBlock Text="Prioriza por tiempo de espera. Cada pedido a su punto."  FontSize="10" FontWeight="Light" Grid.Row="2" Padding="40,0,0,0"></TextBlock>
+
+                <Border Grid.Row="3" 
+        Margin="40,20,40,0"
+        Background="{StaticResource SurfaceDarkBrush}" 
+        BorderBrush="{StaticResource BorderSubtleBrush}" 
+        BorderThickness="1" 
+        CornerRadius="6" 
+        Padding="16">
+                    <Grid VerticalAlignment="Center">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="12*"/>
+                            <ColumnDefinition Width="20*"/>
+                            <ColumnDefinition Width="12*"/>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="10*"/>
+                            <ColumnDefinition Width="36*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Text="6" 
+                   FontWeight="ExtraBold" 
+                   Foreground="{StaticResource BrandMustardBrush}" 
+                   FontSize="30" 
+                   Grid.Column="0"/>
+                        <TextBlock Text="Pedidos Pendientes" 
+                                   Grid.Column="1" 
+                                   VerticalAlignment="Center" 
+                                   Foreground="{StaticResource BorderSubtleBrush}">
+                        </TextBlock>
+                        <TextBlock Grid.Column="2" 
+                            Foreground="{StaticResource BrandMustardBrush}" 
+                            FontSize="30" 
+                            Text="28"
+                            FontWeight="ExtraBold"
+                            ></TextBlock>
+                        <TextBlock Text="Pedidos Pendientes" 
+                           Grid.Column="3" 
+                           VerticalAlignment="Center" 
+                           Foreground="{StaticResource BorderSubtleBrush}">
+                        </TextBlock>
+                        <Rectangle Grid.Column="4" 
+                           Width="1" 
+                           Fill="{StaticResource BorderSubtleBrush}" 
+                           VerticalAlignment="Stretch"
+                           />
+
+
+                    </Grid>
+                </Border>
+            </Grid>
+        </Grid>
+    </Grid>
+    <!-- Utilizar para todo grid por que me permite ajustar el tamaño-->
+    </mah:MetroWindow>
