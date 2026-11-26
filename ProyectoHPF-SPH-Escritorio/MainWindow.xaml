@@ -83,7 +83,7 @@
         <!-- Area Principal -->
         <Grid Grid.Column="1">
             <Grid.RowDefinitions>
-                <RowDefinition Height="100"/>
+                <RowDefinition Height="130"/>
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
@@ -95,8 +95,11 @@
 
                         <!-- Esto tambien debe ser automatico -->
                         <TextBlock Text="Miércoles, 28 oct · 20:42" Foreground="{StaticResource TextSecondaryBrush}" VerticalAlignment="Center" Margin="0,0,16,0"/>
-                        <Border Background="{StaticResource SurfaceSecondaryBrush}" CornerRadius="16" Padding="12,6" Margin="0,0,16,0">
-                            <TextBlock Text="Trabajador" FontWeight="Bold"/>
+                        <Border CornerRadius="16" Padding="12,6" >
+                            <Button Click="Button_Click">
+                                <TextBlock Text="Cerrar Sesion" FontWeight="Bold"/>
+                            </Button>
+                            
                         </Border>
                     </StackPanel>
                 </Grid>

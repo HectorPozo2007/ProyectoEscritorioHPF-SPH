@@ -5,6 +5,7 @@
         TextElement.Foreground="{DynamicResource MaterialDesignBody}"
         Background="{DynamicResource MaterialDesignPaper}"
         Title="Log In" Height="700" Width="1000"
+        WindowStyle="none"
         WindowStartupLocation="CenterScreen">
     <Grid>
         <Grid.ColumnDefinitions>
@@ -30,7 +31,7 @@
                                     <ColumnDefinition Width="*" />
                                 </Grid.ColumnDefinitions>
                                 <mat:PackIcon Kind="EmailOutline" Grid.Column="0" Width="24" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#30221C" />
-                                <TextBox Grid.Column="1" mat:HintAssist.Hint="Correo electrónico" mat:TextFieldAssist.DecorationVisibility="Hidden" BorderThickness="0" VerticalAlignment="Center" FontSize="15" Background="Transparent" Foreground="#30221C" />
+                                <TextBox x:Name="txtUser" Grid.Column="1" mat:HintAssist.Hint="Correo electrónico" mat:TextFieldAssist.DecorationVisibility="Hidden" BorderThickness="0" VerticalAlignment="Center" FontSize="15" Background="Transparent" Foreground="#30221C" />
                             </Grid>
                         </Border>
 
@@ -42,7 +43,7 @@
                                     <ColumnDefinition Width="*" />
                                 </Grid.ColumnDefinitions>
                                 <mat:PackIcon Kind="LockOutline" Grid.Column="0" Width="24" Height="24" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#30221C" />
-                                <PasswordBox Grid.Column="1" mat:HintAssist.Hint="Contraseña" mat:TextFieldAssist.DecorationVisibility="Hidden" BorderThickness="0" VerticalAlignment="Center" FontSize="15" Background="Transparent" Foreground="#30221C" />
+                                <PasswordBox x:Name="txtPassword" Grid.Column="1" mat:HintAssist.Hint="Contraseña" mat:TextFieldAssist.DecorationVisibility="Hidden" BorderThickness="0" VerticalAlignment="Center" FontSize="15" Background="Transparent" Foreground="#30221C" />
                             </Grid>
                         </Border>
 
@@ -58,6 +59,7 @@
 
                         <!-- Botón Principal -->
                         <Button Style="{StaticResource MaterialDesignRaisedButton}" 
+                                Click="Button_Click"
                                 mat:ButtonAssist.CornerRadius="25" 
                                 Height="50" Background="#C92D24" BorderBrush="#C92D24" Foreground="White" 
                                 FontSize="16" FontWeight="Bold" Content="LOG IN" />
