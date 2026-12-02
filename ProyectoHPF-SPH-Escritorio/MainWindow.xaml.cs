@@ -20,18 +20,37 @@ namespace ProyectoHPF_SPH_Escritorio
     public partial class MainWindow : MetroWindow
     {
         private readonly Func<Login> _loginFactory;
-        public MainWindow(Func<Login> loginFactory)
+        private readonly Func<Stock> _stockFactory;
+        public MainWindow(Func<Login> loginFactory,Func<Stock> stockFactory)
         {
             InitializeComponent();
             _loginFactory = loginFactory;
+            _stockFactory = stockFactory;
         }
 
-        private void Button_Click(object sender, RoutedEventArgs e)
+        private void Button_Cerrar_Sesion(object sender, RoutedEventArgs e)
         {
             Login login = _loginFactory();
             Application.Current.MainWindow = login;
             login.Show();
             this.Close();
+        }
+
+
+        private void Button_Nav_Inventario(object sender, RoutedEventArgs e)
+        {
+            Stock stock = _stockFactory();
+            Application.Current.MainWindow = stock;
+            stock.Show();
+            this.Close();
+        }
+        private void Button_Nav_Pedidos(object sender, RoutedEventArgs e)
+        {
+            // Ya estás en Pedidos
+        }
+        private void Button_Nav_Productos(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }

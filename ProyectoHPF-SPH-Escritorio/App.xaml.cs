@@ -29,12 +29,15 @@ namespace ProyectoHPF_SPH_Escritorio
             // 1. Registrar las ventanas en el contenedor
             services.AddTransient<Login>();
             services.AddTransient<MainWindow>();
+            services.AddTransient<Stock>();
 
             // 2. Registrar las factorías para romper la dependencia circular
             services.AddTransient<Func<Login>>(serviceProvider =>
                 () => serviceProvider.GetRequiredService<Login>());
             services.AddTransient<Func<MainWindow>>(serviceProvider =>
                 () => serviceProvider.GetRequiredService<MainWindow>());
+            services.AddTransient<Func<Stock>>(serviceProvider =>
+                () => serviceProvider.GetRequiredService<Stock>());
         }
 
 
